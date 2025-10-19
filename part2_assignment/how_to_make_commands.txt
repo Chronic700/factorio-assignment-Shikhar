@@ -1,0 +1,21 @@
+How to run 'factory' instead of 'python factory/main.py'.
+
+1.  Create a New Folder for Scripts:
+    Create a permanent, easy-to-find folder where your command scripts will live.
+    Example: C:\Scripts
+
+2.  Create the 'factory.bat' file in Scripts folder:
+    -Paste these
+      @echo off
+      python %~dp0..\factory\main.py %*
+
+3.  Create the 'belts.bat' file in Scripts folder:
+    - Paste these
+      @echo off
+      python %~dp0..\belts\main.py %*
+
+4.  Add Your Scripts Folder to the System PATH:
+
+You can now run the commands from any directory:
+    factory < input.json > output.json
+    belts < input.json > output.json

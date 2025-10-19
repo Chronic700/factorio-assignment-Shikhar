@@ -1,0 +1,4 @@
+Name: Shikhar Gupta
+Email: shikhar.maths.iitd@gmail.com
+OS: Windows 11
+Language: Python 3.12.7

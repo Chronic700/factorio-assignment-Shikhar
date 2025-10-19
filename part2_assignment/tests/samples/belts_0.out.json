@@ -1,0 +1,36 @@
+{
+  "status": "ok",
+  "max_flow_per_min": 1500.0,
+  "flows": [
+    {
+      "from": "a",
+      "to": "b",
+      "flow": 900.0
+    },
+    {
+      "from": "a",
+      "to": "c",
+      "flow": 600.0
+    },
+    {
+      "from": "b",
+      "to": "sink",
+      "flow": 900.0
+    },
+    {
+      "from": "c",
+      "to": "sink",
+      "flow": 600.0
+    },
+    {
+      "from": "s1",
+      "to": "a",
+      "flow": 900.0
+    },
+    {
+      "from": "s2",
+      "to": "a",
+      "flow": 600.0
+    }
+  ]
+}
